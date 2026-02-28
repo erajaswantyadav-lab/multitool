@@ -1,0 +1,16 @@
+{
+  "rating_hike_pct": {
+    "A+": 22,
+    "A": 16,
+    "B": 11,
+    "C": 6,
+    "D": 0
+  },
+  "floor_hike_pct": 3,
+  "max_hike_pct": 30,
+  "hra_pct": 40,
+  "special_allowance_pct": 25,
+  "pf_employee_pct": 12,
+  "pf_employer_pct": 12,
+  "professional_tax": 200
+}
